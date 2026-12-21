@@ -13,7 +13,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 
-DATA_PATH = Path(__file__).resolve().parent / "data" / "battery_gpr.csv"
+DATA_PATH = Path(__file__).resolve().parent / "battery_gpr.csv"
 LOW_BATTERY_PERCENT = 10
 RANDOM_STATE = 42
 
