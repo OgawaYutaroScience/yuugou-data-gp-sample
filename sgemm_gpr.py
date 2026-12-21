@@ -13,7 +13,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 
-DATA_PATH = Path(__file__).resolve().parent / "data" / "sgemm_gpr.csv"
+DATA_PATH = Path(__file__).resolve().parent / "sgemm_gpr.csv"
 RANDOM_STATE = 42
 
 
